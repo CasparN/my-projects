@@ -32,11 +32,8 @@ const relatedJournal = (await getJournalPosts()).find(
 
 <Shell title={title} page={page}>
   <div class="article-topline">
-    <a href={url()}>← Startpagina</a><span
-      >{
-        page === "about" ? "Over mij" : "Projecten / technische documentatie"
-      }</span
-    >
+    <a href={url()}>← Startpagina</a>
+    <span>{page === "about" ? "Over mij" : "Projecten"}</span>
   </div>
   <div class:list={["article-layout", { "about-layout": page === "about" }]}>
     <aside class="article-aside">
