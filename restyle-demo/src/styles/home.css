@@ -17,7 +17,7 @@
   grid-template-rows: 1fr auto;
   min-height: 47cqw;
   /* Reserve the height of the navigation over the photograph. */
-  padding: calc(3.1cqw + max(40px, 6.25cqw * 50 / 74)) 5.4cqw 3.6cqw;
+  padding: calc(3.1cqw + var(--header-height)) 5.4cqw 3.6cqw;
   color: #fffef6;
   background: #304b44;
   --accent: currentColor;
@@ -256,7 +256,7 @@
 @container (max-width: 590px) {
   .landscape {
     min-height: 105cqw;
-    padding: calc(5.2cqw + 40px) 5.4cqw 6cqw;
+    padding: calc(5.2cqw + var(--header-height)) 5.4cqw 6cqw;
   }
   .identity {
     padding-top: 3cqw;

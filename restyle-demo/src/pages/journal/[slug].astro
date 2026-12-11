@@ -17,11 +17,11 @@ const { Content, headings } = await render(entry);
 
 <Shell title={entry.data.title} page={"journal/" + entry.id}>
   <div class="article-topline">
-    <a href={url("journal")}>← Journal</a><span>{entry.data.category}</span>
+    <a href={url("journal")}>← Blog</a><span>{entry.data.category}</span>
   </div>
   <header class="journal-post-title">
     <span class="eyebrow"
-      >{entry.data.draft ? "Concepttekst ter bespreking" : "Journal"}</span
+      >{entry.data.draft ? "Concepttekst ter bespreking" : "Blog"}</span
     ><h1>{entry.data.title}</h1><p>{entry.data.description}</p>
   </header>
   <div class="article-layout journal-article">

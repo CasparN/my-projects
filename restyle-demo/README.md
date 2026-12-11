@@ -12,7 +12,7 @@ npm ci
 npm run dev
 ```
 
-Open `http://localhost:4321/portfolio/`. Project pages are under `/portfolio/projects/`; journal entries are under `/portfolio/journal/`.
+Open `http://localhost:4321/portfolio/`. Project pages are under `/portfolio/projects/`; blog posts are under `/portfolio/journal/`.
 
 ```sh
 npm run check
@@ -24,11 +24,11 @@ npm run preview
 
 - In `../docs/index.md`, the first heading and paragraph give the name and introduction over the landscape. The first list item is the featured project. Each following item becomes a smaller story with its description as the headline. Use a project link followed by a dash and the description.
 - Project articles and the about page live in `../docs`.
-- Journal entries live in `src/content/journal`.
+- Blog posts live in `src/content/journal`.
 - `src/lib/home.ts` matches photographs to project paths so reordering projects keeps their photos. Projects without a matching photo appear as text.
 - `src/lib/site.ts` records the last update date shown in the footer.
 
-A journal entry has this frontmatter:
+Each blog post includes the following frontmatter.
 
 ```yaml
 ---
@@ -36,7 +36,7 @@ title: Entry title
 description: A short introduction.
 cover: photograph-name
 coverAlt: A description of the photograph.
-category: Journal
+category: Blog
 date: 2026-05-18
 draft: true
 ---
@@ -44,9 +44,9 @@ draft: true
 
 Write the body underneath in Markdown. `cover` refers to prepared media without the size suffix or extension. Entries sort by date, newest first; `order` is an optional tiebreaker. An optional `relatedProject` object, with `path` and `label`, links an entry to its project article.
 
-The homepage uses the newest available journal entry unless `featuredJournal` in `docs/index.md` names a particular entry slug. The landscape link and the story below the projects open the same entry. Set it to `none` to hide both. The Journal navigation link always opens the archive. A missing or unpublished selection falls back to the newest available entry.
+The homepage uses the newest available blog post unless `featuredJournal` in `docs/index.md` names a particular entry slug. The landscape link and the story below the projects open the same entry. Set it to `none` to hide both. The Blog navigation link always opens the archive. A missing or unpublished selection falls back to the newest available entry.
 
-Drafts appear in the development preview and are excluded from static builds. New journal Markdown files are ignored by Git until explicitly selected for publication. Setting `draft: false` makes an entry eligible for a build; it does not commit or publish it. Edits to already tracked entries remain tracked and must be reviewed before committing.
+Drafts appear in the development preview and are excluded from static builds. New blog post files are ignored by Git until explicitly selected for publication. Setting `draft: false` makes an entry eligible for a build; it does not commit or publish it. Edits to already tracked entries remain tracked and must be reviewed before committing.
 
 ## Photographs and video
 

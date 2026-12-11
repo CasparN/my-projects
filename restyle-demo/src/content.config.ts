@@ -17,7 +17,11 @@ export const collections = {
       description: z.string(),
       cover: z.string(),
       coverAlt: z.string(),
-      category: z.string().default("Journal"),
+      // Field desk also writes "Journal" as the default category.
+      category: z
+        .string()
+        .default("Blog")
+        .transform((name) => (name === "Journal" ? "Blog" : name)),
       date: z.coerce.date().optional(),
       relatedProject: z
         .object({ path: z.string(), label: z.string() })

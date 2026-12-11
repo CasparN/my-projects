@@ -99,6 +99,8 @@ em {
   top: 10px;
 }
 .site-wrap {
+  --logo-width: clamp(42px, 6cqw, 92px);
+  --header-height: max(40px, var(--logo-width) * 0.8);
   position: relative;
   container-type: inline-size;
   max-width: 1520px;
@@ -121,9 +123,10 @@ em {
   color: #fffef6;
   --accent: currentColor;
 }
-.summit {
+.monogram {
   display: block;
-  width: clamp(44px, 6.25cqw, 95px);
+  width: var(--logo-width);
+  height: var(--header-height);
 }
 .site-header nav {
   display: flex;
@@ -209,15 +212,17 @@ em {
     width: 100%;
   }
 }
+@media (max-width: 590px) {
+  .site-wrap {
+    --logo-width: 10.5cqw;
+  }
+}
 @container (max-width: 590px) {
   .site-header {
     padding: 5.2cqw 5.4cqw;
   }
   .homepage .site-header {
     padding-top: 5.2cqw;
-  }
-  .summit {
-    width: 11cqw;
   }
   .site-header nav {
     gap: 4.15cqw;
