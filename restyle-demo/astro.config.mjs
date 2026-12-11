@@ -170,6 +170,8 @@ function existingMarkdown() {
 }
 
 export default defineConfig({
+  // Field desk shows the page as visitors will see it.
+  devToolbar: { enabled: !process.env.PORTFOLIO_EDITOR_MEDIA },
   server: {
     allowedHosts: (process.env.PORTFOLIO_ALLOWED_HOST || "")
       .split(",")

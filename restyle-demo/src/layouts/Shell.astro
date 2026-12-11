@@ -5,7 +5,8 @@ import "@fontsource-variable/dm-sans";
 import "@fontsource/ibm-plex-mono/400.css";
 import "katex/dist/katex.min.css";
 import "../styles/global.css";
-import { url } from "../lib/site";
+import Arrow from "../components/Arrow.astro";
+import { lastUpdated, url } from "../lib/site";
 import serifFont from "@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url";
 import italicFont from "@fontsource-variable/newsreader/files/newsreader-latin-wght-italic.woff2?url";
 import sansFont from "@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2?url";
@@ -14,6 +15,10 @@ interface Props {
   page?: string;
 }
 const { title, page = "" } = Astro.props;
+const updatedLabel = new Intl.DateTimeFormat("nl-NL", {
+  dateStyle: "long",
+  timeZone: "UTC",
+}).format(new Date(lastUpdated));
 const priorityFonts = [serifFont, italicFont, sansFont];
 ---
 
@@ -58,11 +63,28 @@ const priorityFonts = [serifFont, italicFont, sansFont];
       }
     </script>
   </head>
-  <body>
+  <body id="top">
     <a class="skip" href="#main">Naar inhoud</a>
-    <div class="site-wrap">
+    <div class:list={["site-wrap", { homepage: !page }]}>
       <header class="site-header">
-        <a class="wordmark" href={url()}>Mijn portfolio</a>
+        <a href={url()} aria-label="Mijn portfolio">
+          <svg
+            class="summit"
+            viewBox="0 0 74 50"
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2.7"
+            aria-hidden="true"
+          >
+            <path
+              d="M3 32 24 6l12 15L46 10l23 22M17 16l7 3 6-5M26 32l10-11m3 8 7-8 9 11M5 38h62M17 45h37"
+            ></path>
+            <circle cx="60" cy="8" r="5.6" fill="currentColor" stroke="none"
+            ></circle>
+          </svg>
+        </a>
         <nav aria-label="Hoofdnavigatie">
           <a
             href={url("projects")}
@@ -79,25 +101,29 @@ const priorityFonts = [serifFont, italicFont, sansFont];
             href={url("about")}
             aria-current={page === "about" ? "page" : undefined}>Over mij</a
           >
-          <a class="contact-link" href={url("about") + "#contact"}
-            >Contact</a
-          >
-          <button
-            class="theme-toggle"
-            type="button"
-            aria-label="Licht / donker: wissel kleurmodus"
-            ><span aria-hidden="true">◐</span>
-            <span data-theme-label>Licht / donker</span></button
-          >
+          <a href="https://linkedin.com/in/casparniekus/">
+            Contact <Arrow diagonal />
+          </a>
         </nav>
       </header>
       <main id="main" tabindex="-1"><slot /></main>
       <footer class="site-footer">
-        <a href={url()}>Caspar Niekus</a><span
-          >Embedded software · IoT · Hardware</span
-        ><a href="https://linkedin.com/in/casparniekus/">LinkedIn ↗</a><a
-          href="https://github.com/CasparN">GitHub ↗</a
-        ><a href="#main">Naar boven ↑</a>
+        <div>
+          <a href={url()}>Caspar Niekus</a>
+          <small
+            >Bijgewerkt op <time datetime={lastUpdated}>{updatedLabel}</time
+            ></small
+          >
+        </div>
+        <a href="https://linkedin.com/in/casparniekus/"
+          >LinkedIn <Arrow diagonal /></a
+        >
+        <a href="https://github.com/CasparN">GitHub <Arrow diagonal /></a>
+        <button class="theme-toggle" type="button" hidden>
+          <span aria-hidden="true">◐</span>
+          <span data-theme-label>Licht / donker</span>
+        </button>
+        <a href="#top">Naar boven ↑</a>
       </footer>
     </div>
     <script>
@@ -115,6 +141,7 @@ const priorityFonts = [serifFont, italicFont, sansFont];
         button?.setAttribute("aria-pressed", String(dark));
       }
       sync();
+      if (button) button.hidden = false;
       button?.addEventListener("click", () => {
         const theme =
           document.documentElement.dataset.theme === "dark" ? "light" : "dark";
