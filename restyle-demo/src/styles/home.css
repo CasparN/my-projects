@@ -17,7 +17,7 @@
   grid-template-rows: 1fr auto;
   min-height: 47cqw;
   /* Reserve the height of the navigation over the photograph. */
-  padding: calc(3.1cqw + var(--header-height)) 5.4cqw 3.6cqw;
+  padding: var(--header-height) 5.4cqw 3.6cqw;
   color: #fffef6;
   background: #304b44;
   --accent: currentColor;
@@ -173,41 +173,47 @@
 .journal-picture img {
   aspect-ratio: 4 / 3;
 }
-.stories,
-.journal-feature {
+.stories {
   border-top: 1px solid var(--line);
-  padding: 3.85cqw 0 5.85cqw;
+  padding: min(3.85cqw, 34px) 0 min(5.85cqw, 44px);
 }
 .section-heading {
   justify-content: space-between;
 }
+.section-heading h2 {
+  font-size: clamp(26px, 3.85cqw, 36px);
+}
 .section-heading a {
-  font-size: clamp(14px, 1.57cqw, 21px);
+  font-size: clamp(14px, 1.57cqw, 16px);
   gap: 0.45em;
 }
 .entries {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 4.4cqw;
+  gap: min(4.4cqw, 36px);
 }
 .entries:not(:empty) {
-  margin-top: 2.35cqw;
+  margin-top: min(2.35cqw, 22px);
 }
 .project-photo img {
   aspect-ratio: 1.95;
+  max-height: 232px;
+}
+[data-photo="aura"] img {
+  object-position: 50% 88%;
 }
 [data-photo="counter"] img {
-  object-position: 50% 29%;
+  object-position: 50% 24%;
 }
 .project-card h3 {
-  margin: 1.8cqw 0 0.8cqw;
-  font: 470 3.25cqw/1.09 var(--serif);
+  margin: min(1.8cqw, 18px) 0 8px;
+  font: 470 clamp(20px, 3.25cqw, 30px)/1.12 var(--serif);
   letter-spacing: -0.032em;
-  max-width: 19em;
-  text-wrap: pretty;
+  max-width: 18em;
+  text-wrap: balance;
 }
 .project-card em {
-  font: italic 440 max(16px, 2cqw)/1.2 var(--serif);
+  font: italic 440 clamp(16px, 2cqw, 19px)/1.2 var(--serif);
   color: var(--muted);
 }
 .project-card em .arrow {
@@ -219,11 +225,12 @@
   color: var(--ink);
 }
 .journal-feature {
+  border-top: 1px solid var(--line);
   display: grid;
   grid-template-columns: 30% 1fr;
   align-items: center;
   gap: 4.4cqw;
-  padding-bottom: 3.85cqw;
+  padding: 3.85cqw 0;
 }
 .journal-feature h2 {
   margin-top: 1.4cqw;
@@ -256,7 +263,7 @@
 @container (max-width: 590px) {
   .landscape {
     min-height: 105cqw;
-    padding: calc(5.2cqw + var(--header-height)) 5.4cqw 6cqw;
+    padding-bottom: 6cqw;
   }
   .identity {
     padding-top: 3cqw;
@@ -324,10 +331,10 @@
     padding: 7cqw 0 8cqw;
   }
   .section-heading h2 {
-    font-size: 7.3cqw;
+    font-size: min(7.3cqw, 31px);
   }
   .section-heading a {
-    font-size: max(13px, 3.72cqw);
+    font-size: clamp(13px, 3.72cqw, 16px);
   }
   .entries {
     grid-template-columns: 1fr;
@@ -350,13 +357,16 @@
   .journal-picture img {
     aspect-ratio: 1.15;
   }
-  .project-card h3,
+  .project-card h3 {
+    font-size: min(5.85cqw, 24px);
+    margin: 0 0 8px;
+  }
   .journal-feature h2 {
     font-size: 5.85cqw;
     margin: 0 0 2.5cqw;
   }
   .project-card em {
-    font-size: max(15px, 4.2cqw);
+    font-size: clamp(15px, 4.2cqw, 18px);
   }
   .journal-feature .eyebrow {
     font: 500 max(12px, 3.4cqw)/1.5 var(--sans);
