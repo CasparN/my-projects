@@ -72,31 +72,27 @@ const relatedJournal = (await getJournalPosts()).find(
       {
         page === "about" && (
           <div class="personal-photos">
-            <>
-              <figure>
-                <>
-                  <Photo
-                    name="at-the-mill"
-                    alt="Aan het werk bij een kleine freesmachine"
-                  />
-                </>
-              </figure>
-              <figure>
-                <>
-                  <Photo
-                    name="raft"
-                    alt="Een zelfgebouwd vlot van boomstammen met spullen en een zeil op het water"
-                  />
-                  <figcaption>Buiten mijn studie</figcaption>
-                </>
-              </figure>
-              <figure class="wide">
-                <Photo
-                  name="quiet-water"
-                  alt="Een stil meer in de mist, met een donkere rots in het water"
-                />
-              </figure>
-            </>
+            <figure>
+              <Photo
+                name="at-the-mill"
+                alt="Aan het werk bij een kleine freesmachine"
+                sizes="(max-width: 760px) 88vw, 348px"
+              />
+            </figure>
+            <figure>
+              <Photo
+                name="raft"
+                alt="Een zelfgebouwd vlot van boomstammen met spullen en een zeil op het water"
+                sizes="(max-width: 760px) 88vw, 348px"
+              />
+              <figcaption>Buiten mijn studie</figcaption>
+            </figure>
+            <figure class="wide">
+              <Photo
+                name="molen"
+                alt="Een molen aan het water, gezien tussen de rietpluimen door"
+              />
+            </figure>
           </div>
         )
       }

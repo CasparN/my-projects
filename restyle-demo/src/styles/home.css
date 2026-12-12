@@ -24,6 +24,7 @@
 }
 .scenes,
 .scenes > div,
+.scenes > div::after,
 .scenes::after {
   position: absolute;
   inset: 0;
@@ -35,8 +36,30 @@
   height: 100%;
   object-position: center 55%;
 }
-.scenes .raft {
-  filter: brightness(0.8);
+.scenes .dijkpad {
+  --shade: 0.3;
+}
+.scenes .bergkam,
+.scenes .mountain-path {
+  --shade: 0.22;
+}
+/* Cover crops horizontally on phones and vertically on wide screens. */
+.scenes .dijkpad img {
+  object-position: 73% 45%;
+}
+.scenes .bergkam img {
+  object-position: 93% 39%;
+}
+.scenes .avondriet img {
+  object-position: 2% 87%;
+}
+.scenes > div::after {
+  content: "";
+  background: radial-gradient(
+    ellipse 56% 43% at 50% 52%,
+    rgb(7 28 21 / var(--shade, 0)) 63%,
+    transparent
+  );
 }
 .scenes::after {
   content: "";

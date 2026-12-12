@@ -20,11 +20,22 @@ const journalPost =
 const journalUrl = journalPost ? url("journal/" + journalPost.id) : "";
 const scenes = [
   {
+    name: "dijkpad",
+    alt: "Een smal pad langs het water in de avondzon",
+  },
+  {
+    name: "bergkam",
+    alt: "Een steile bergkam met daarachter een dal in de nevel",
+  },
+  { name: "quiet-water", alt: "Een stil meer in de mist" },
+  {
     name: "mountain-path",
     alt: "Wandelpad door de bergen met uitzicht op een meer",
   },
-  { name: "quiet-water", alt: "Een stil meer in de mist" },
-  { name: "raft", alt: "Zelfgebouwd vlot van boomstammen bij de waterkant" },
+  {
+    name: "avondriet",
+    alt: "De zon zakt achter de huizen aan de overkant van het water",
+  },
 ];
 ---
 
@@ -32,10 +43,9 @@ const scenes = [
   <div class="scenes">
     {
       scenes.map((scene, index) => (
-        <div hidden={index !== 0}>
+        <div class={scene.name} hidden={index !== 0}>
           <Photo
             {...scene}
-            class={scene.name}
             eager={index === 0}
             sizes="(max-width: 590px) 140vw, (max-width: 1520px) 100vw, 1520px"
           />

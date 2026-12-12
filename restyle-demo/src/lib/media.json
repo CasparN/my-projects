@@ -88,5 +88,25 @@
     "width": 1600,
     "height": 1200,
     "smallWidth": 640
+  },
+  "dijkpad": {
+    "width": 1600,
+    "height": 1200,
+    "smallWidth": 640
+  },
+  "bergkam": {
+    "width": 1600,
+    "height": 1200,
+    "smallWidth": 640
+  },
+  "avondriet": {
+    "width": 1600,
+    "height": 1200,
+    "smallWidth": 640
+  },
+  "molen": {
+    "width": 1600,
+    "height": 1200,
+    "smallWidth": 640
   }
 }
