@@ -12,9 +12,13 @@ Ik ben nieuwsgierig, werk graag zelfstandig en duik graag diep in technische pro
 
 ## Buiten mijn studie
 
-Naast mijn technische werk ben ik actief bij scouting. Iedere vrijdagavond organiseer ik samen met andere vrijwilligers een opkomst voor kinderen van 7 tot 11 jaar. Daarnaast gaan we ieder jaar een week op kamp. Daar heb ik veel geleerd over verantwoordelijkheid nemen, activiteiten en kampen organiseren en duidelijk communiceren met zowel kinderen als andere vrijwilligers.
+Naast school en mijn persoonlijke projecten ben ik actief bij scouting. Iedere vrijdagavond organiseer ik samen met andere vrijwilligers een opkomst voor kinderen van 7 tot 11 jaar. Ook gaan we elke zomer een week op kamp. Als leiding heb ik veel geleerd over verantwoordelijkheid nemen, activiteiten en kampen organiseren en duidelijk communiceren met zowel kinderen als andere vrijwilligers.
 
-Daarnaast heb ik twee jaar ervaring als studentmentor. In die rol ondersteun ik docenten tijdens lessen en help ik eerstejaarsstudenten met technische en inhoudelijke vragen. Ook heb ik zelf een les over hardware gegeven in een collegezaal.
+In de afgelopen jaren heb ik geleerd om zelf rustig te blijven als er een ongelukje gebeurt. Want als jij rustig bent, blijven de kinderen ook rustig. Verder is het belangrijk dat iedereen zijn eigen rol pakt. Zo houdt de een zich bezig met de andere kinderen, terwijl de ander zich ontfermt over het kind dat zich heeft bezeerd. Daarom ben ik heel erg blij en trots op hoe goed ons leidingteam kan samenwerken en hoeveel we van elkaar leren.
+
+Daarnaast heb ik drie jaar ervaring als studentmentor. In die rol ondersteun ik docenten tijdens lessen, help ik eerstejaarsstudenten met technische en inhoudelijke vragen en geef ik feedback. Ik merk dat ik steeds beter doorheb waar iemand eigenlijk op vastloopt. Soms kan ik diegene zelf verder helpen, soms schakel ik een docent in.
+
+Ook hou ik ontzettend van hardlopen. Het helpt me om mijn hoofd leeg te maken en af en toe wat frustratie kwijt te raken. In 2025 heb ik een marathon gelopen en in 2026 liep ik de Dam tot Damloop in 01:11:02. Daar ben ik best trots op. In 2027 hoop ik die tijd te verbeteren en nog een marathon te lopen.
 
 ## Contact
 
